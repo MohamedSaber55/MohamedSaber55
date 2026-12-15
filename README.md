@@ -1,6 +1,6 @@
 <!-- The images below are built by scripts/generate.mjs and refreshed daily by .github/workflows/profile.yml. Edit scripts/profile.config.mjs to change the content. -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/header-dark.svg" /><img src="./profile/header-light.svg" alt="Mohamed Saber, full-stack developer and co-founder of Apex Software, Cairo" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/header-dark.svg" /><img src="./profile/header-light.svg" alt="Mohamed Saber, software developer and co-founder of Apex Software, Cairo" width="100%" /></picture>
 
 <p align="center">
   <a href="https://www.mohamed-saber.com/en">Portfolio</a> &nbsp;·&nbsp;

@@ -5,15 +5,17 @@ export default {
   login: "MohamedSaber55",
   // Big pixel name in the header (A-Z, 0-9, space, dash, dot).
   pixelName: "SABER",
-  tagline: "Full-stack developer · Co-founder & CEO, Apex Software",
+  tagline: "Software developer · Co-founder & CEO, Apex Software",
   location: "Cairo, Egypt",
   // Part of the avatar to pixelate (fractions of its width). Delete to use the whole photo.
   portraitCrop: { x: 0.14, y: 0.0, size: 0.72 },
 
   // `git log --graph` section, newest first.
   about: [
-    { date: "Jul 2025", message: "co-founded Apex Software, leading as CEO and full-stack dev", head: true },
-    { date: "May 2025", message: "joined Engosoft as a front-end developer" },
+    { date: "Now", message: "building Engosoft's new headless website with Next.js", head: true },
+    { date: "Jul 2025", message: "co-founded Apex Software and lead it as CEO" },
+    { date: "May 2025", message: "software developer at Engosoft, custom Odoo modules" },
+    { date: "", message: "inherit and extend Odoo modules for what the company needs" },
     { date: "Aug 2024", message: "front-end developer at Nasser Pharmacy" },
     { date: "Jan 2024", message: "first front-end role at AITech" },
     { date: "Jul 2023", message: "finished the ITI front-end development diploma" },
