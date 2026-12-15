@@ -166,7 +166,7 @@ async function liveData() {
   const base = await gql(
     token,
     `query($login:String!){user(login:$login){createdAt avatarUrl(size:256)
-      pullRequests{totalCount} issues{totalCount}
+      followers{totalCount}
       contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`,
     { login },
   );
@@ -217,7 +217,7 @@ async function liveData() {
 
   return {
     avatarUrl: user.avatarUrl,
-    stats: { commits, prs: user.pullRequests.totalCount, issues: user.issues.totalCount, stars, repos: repoCount },
+    stats: { commits, followers: user.followers.totalCount, lastYear: user.contributionsCollection.contributionCalendar.totalContributions, stars, repos: repoCount },
     languages: [...langs.entries()].sort((a, b) => b[1] - a[1]),
     calendar: user.contributionsCollection.contributionCalendar.weeks.map((w) => w.contributionDays),
     lastYear: user.contributionsCollection.contributionCalendar.totalContributions,
@@ -268,7 +268,7 @@ function sampleData() {
   }
   return {
     avatarUrl: null,
-    stats: { commits: 2140, prs: 96, issues: 31, stars: 48, repos: 64 },
+    stats: { commits: 2140, followers: 120, lastYear: 1480, stars: 48, repos: 64 },
     languages: [
       ["TypeScript", 52],
       ["JavaScript", 21],
@@ -441,8 +441,8 @@ function stack(t, theme) {
 function stats(t, s) {
   const items = [
     ["commits", s.commits],
-    ["PRs", s.prs],
-    ["issues", s.issues],
+    ["followers", s.followers],
+    ["last year", s.lastYear],
     ["stars", s.stars],
     ["repos", s.repos],
   ];
