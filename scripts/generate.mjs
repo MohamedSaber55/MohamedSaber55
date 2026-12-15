@@ -559,7 +559,7 @@ function streak(t, data) {
 }
 
 function projectsHead(t) {
-  return doc(W, 58, t, heading(t, 24, 36, "projects", "gh repo list --sort stars --limit 3"));
+  return doc(W, 58, t, heading(t, 24, 36, "projects", `gh repo list --sort stars --limit ${config.projects.length}`));
 }
 
 function projectRow(t, p, i) {
