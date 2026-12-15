@@ -1,0 +1,42 @@
+name: Build profile SVGs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
+  schedule:
+    - cron: "17 3 * * *" # every day, 05:17 Cairo time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-svgs
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm install --prefix scripts --no-audit --no-fund
+
+      - run: node scripts/generate.mjs
+        env:
+          # Optional: add a read-only token as PROFILE_STATS_TOKEN to count private repos too.
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit changed SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet || (git commit -m "Update profile SVGs [skip ci]" && git push)

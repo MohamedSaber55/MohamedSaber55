@@ -1,0 +1,12 @@
+{
+  "name": "profile-svgs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generate.mjs",
+    "preview": "node generate.mjs --sample"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

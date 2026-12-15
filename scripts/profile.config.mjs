@@ -1,0 +1,48 @@
+// Everything personal on the profile lives here. Edit this file, push, and the
+// workflow rebuilds every SVG in /profile.
+
+export default {
+  login: "MohamedSaber55",
+  // Big pixel name in the header (A-Z, 0-9, space, dash, dot).
+  pixelName: "SABER",
+  tagline: "Full-stack developer · Co-founder & CEO, Apex Software",
+  location: "Cairo, Egypt",
+  // Part of the avatar to pixelate (fractions of its width). Delete to use the whole photo.
+  portraitCrop: { x: 0.14, y: 0.0, size: 0.72 },
+
+  // `git log --graph` section, newest first.
+  about: [
+    { date: "Jul 2025", message: "co-founded Apex Software, leading as CEO and full-stack dev", head: true },
+    { date: "May 2025", message: "joined Engosoft as a front-end developer" },
+    { date: "Aug 2024", message: "front-end developer at Nasser Pharmacy" },
+    { date: "Jan 2024", message: "first front-end role at AITech" },
+    { date: "Jul 2023", message: "finished the ITI front-end development diploma" },
+    { date: "Aug 2022", message: "started the Route Academy full-stack diploma" },
+    { date: "", message: "init: B.Sc., Beni-Suef University" },
+  ],
+
+  // Selected projects, each drawn as its own clickable row.
+  projects: [
+    {
+      slug: "saudi-internet-packages",
+      name: "saudi-internet-packages",
+      description: "Bilingual service platform with a content dashboard",
+      stack: "Next.js · NestJS · PostgreSQL",
+      url: "https://www.mohamed-saber.com/en/projects/saudi-internet-packages-platform",
+    },
+    {
+      slug: "zidni-academy",
+      name: "zidni-academy",
+      description: "Learning platform for Quran and Arabic students",
+      stack: "Next.js · Node.js · MongoDB",
+      url: "https://www.mohamed-saber.com/en/projects/zidni-academy-quran-and-arabic-learning-platform",
+    },
+    {
+      slug: "amar",
+      name: "amar",
+      description: "Arabic contractor app with voice input, works offline",
+      stack: "React Native · Expo · SQLite",
+      url: "https://www.mohamed-saber.com/en/projects/amar-contractor-voice-app",
+    },
+  ],
+};

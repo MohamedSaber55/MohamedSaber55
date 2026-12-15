@@ -1,55 +1,28 @@
-<h1>Mohamed Saber</h1>
+<!-- The images below are built by scripts/generate.mjs and refreshed daily by .github/workflows/profile.yml. Edit scripts/profile.config.mjs to change the content. -->
 
-<p><strong>Full-stack developer · Web, Odoo & AI</strong></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/header-dark.svg" /><img src="./profile/header-light.svg" alt="Mohamed Saber, full-stack developer and co-founder of Apex Software, Cairo" width="100%" /></picture>
 
-<p>I build web applications, business integrations, and tools that simplify everyday work.<br />
-Based in Egypt. Working with businesses across the Gulf and worldwide.</p>
-
-<p>
+<p align="center">
   <a href="https://www.mohamed-saber.com/en">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mohamedsaber5050/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:mohammed.saber.abdeltawab@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://www.mohamed-saber.com/en/contact"><strong>Let's work together ↗</strong></a>
 </p>
 
-<br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/about-dark.svg" /><img src="./profile/about-light.svg" alt="Career so far, written as a git log" width="100%" /></picture>
 
-<h2>Selected work</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg" /><img src="./profile/stack-light.svg" alt="Stack: TypeScript, JavaScript, React, Next.js, React Native, Node.js, Express, NestJS, MongoDB, PostgreSQL, Python, Odoo, Docker" width="100%" /></picture>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://www.mohamed-saber.com/en/projects/saudi-internet-packages-platform"><img src="./assets/projects/saudi-internet-packages-platform.webp" alt="Saudi Internet Packages platform preview" width="100%" /></a>
-      <h3>Saudi Internet Packages</h3>
-      <p>A bilingual service platform with a dashboard for managing content.</p>
-      <p><sub>Next.js · NestJS · PostgreSQL</sub></p>
-      <a href="https://www.mohamed-saber.com/en/projects/saudi-internet-packages-platform">Explore project ↗</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.mohamed-saber.com/en/projects/zidni-academy-quran-and-arabic-learning-platform"><img src="./assets/projects/zidni-academy-quran-and-arabic-learning-platform.webp" alt="Zidni Academy learning platform preview" width="100%" /></a>
-      <h3>Zidni Academy</h3>
-      <p>A learning platform connecting students with Quran and Arabic education.</p>
-      <p><sub>Next.js · Node.js · MongoDB</sub></p>
-      <a href="https://www.mohamed-saber.com/en/projects/zidni-academy-quran-and-arabic-learning-platform">Explore project ↗</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.mohamed-saber.com/en/projects/amar-contractor-voice-app"><img src="./assets/projects/amar-contractor-voice-app.webp" alt="Amar contractor app screens" width="100%" /></a>
-      <h3>Amar</h3>
-      <p>An Arabic contractor app with voice input and offline financial records.</p>
-      <p><sub>React Native · Expo · SQLite</sub></p>
-      <a href="https://www.mohamed-saber.com/en/projects/amar-contractor-voice-app">Explore project ↗</a>
-    </td>
-  </tr>
-</table>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" /><img src="./profile/stats-light.svg" alt="GitHub stats" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/languages-dark.svg" /><img src="./profile/languages-light.svg" alt="Most used languages" width="49%" /></picture>
+</p>
 
-<p><a href="https://www.mohamed-saber.com/en/projects">View all projects →</a></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" /><img src="./profile/streak-light.svg" alt="Contribution streak" width="100%" /></picture>
 
-<h2>Tools I work with</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/projects-dark.svg" /><img src="./profile/projects-light.svg" alt="Selected projects" width="100%" /></picture>
+<a href="https://www.mohamed-saber.com/en/projects/saudi-internet-packages-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-saudi-internet-packages-dark.svg" /><img src="./profile/project-saudi-internet-packages-light.svg" alt="saudi-internet-packages: Bilingual service platform with a content dashboard" width="100%" /></picture></a>
+<a href="https://www.mohamed-saber.com/en/projects/zidni-academy-quran-and-arabic-learning-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-zidni-academy-dark.svg" /><img src="./profile/project-zidni-academy-light.svg" alt="zidni-academy: Learning platform for Quran and Arabic students" width="100%" /></picture></a>
+<a href="https://www.mohamed-saber.com/en/projects/amar-contractor-voice-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-amar-dark.svg" /><img src="./profile/project-amar-light.svg" alt="amar: Arabic contractor app with voice input, works offline" width="100%" /></picture></a>
 
-<p>TypeScript · React · Next.js · Node.js · PostgreSQL · Python · Odoo · Docker</p>
-
-<hr />
-
-<p><strong>Have something in mind?</strong><br />
-Web platforms, Odoo integrations, and AI automation.<br />
-<a href="https://www.mohamed-saber.com/en/contact">Tell me about your project →</a></p>
+<p align="right"><a href="https://www.mohamed-saber.com/en/projects">View all projects →</a></p>
