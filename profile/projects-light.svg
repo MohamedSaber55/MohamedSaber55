@@ -15,6 +15,6 @@
 <g class="fade" style="animation-delay:0s">
   <rect x="24" y="27" width="9" height="9" rx="1.5" fill="#c41d24"/>
   <text x="41" y="36" font-size="13" class="b">projects</text>
-  <text x="116.6" y="36" font-size="12" class="m">gh repo list --sort stars --limit 3</text>
+  <text x="116.6" y="36" font-size="12" class="m">gh repo list --sort stars --limit 4</text>
 </g>
 </svg>

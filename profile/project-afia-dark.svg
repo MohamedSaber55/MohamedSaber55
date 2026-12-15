@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64">
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#ededed}
+  .m{fill:#8a8a93} .a{fill:#ff4545} .b{font-weight:700}
+  
+    .px{opacity:0;transform-box:fill-box;transform-origin:center;animation:px .45s cubic-bezier(.2,.8,.2,1) forwards}
+    .fade{opacity:0;animation:fade .6s ease-out forwards}
+    .draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.6s ease-out forwards}
+    @keyframes px{0%{opacity:0;transform:scale(.1)}70%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+    @keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.px,.fade{animation:none;opacity:1}.draw{animation:none;stroke-dashoffset:0}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="63" rx="10" fill="#0d0d0f" stroke="#26262c"/>
+<g class="px" style="animation-delay:0.15s"><rect x="24" y="22" width="20" height="20" rx="3" fill="#ff4545"/><rect x="29" y="27" width="10" height="10" rx="1.5" fill="#0d0d0f"/></g>
+<g class="fade" style="animation-delay:0.3s">
+  <text x="60" y="30" font-size="14" class="a b">afia</text>
+  <text x="60" y="49" font-size="12" class="m">Arabic medical publishing site with an editorial studio</text>
+  <text x="816" y="30" font-size="11" class="m" text-anchor="end">Next.js · NestJS · GraphQL</text>
+  <text x="816" y="49" font-size="11" text-anchor="end">open ↗</text>
+</g>
+</svg>
